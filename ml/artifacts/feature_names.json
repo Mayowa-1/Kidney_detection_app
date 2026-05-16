@@ -1,0 +1,81 @@
+{
+  "model_features": [
+    "albumin",
+    "blood_glucose",
+    "blood_urea",
+    "serum_creatinine",
+    "potassium",
+    "hemoglobin",
+    "red_blood_cells",
+    "pus_cells",
+    "hypertension",
+    "diabetes_mellitus",
+    "loss_of_appetite",
+    "body_swelling"
+  ],
+  "numeric_features": [
+    "albumin",
+    "blood_glucose",
+    "blood_urea",
+    "serum_creatinine",
+    "potassium",
+    "hemoglobin"
+  ],
+  "categorical_features": [
+    "red_blood_cells",
+    "pus_cells",
+    "hypertension",
+    "diabetes_mellitus",
+    "loss_of_appetite",
+    "body_swelling"
+  ],
+  "optional_app_fields_for_contributing_factors": [
+    "nausea_vomiting",
+    "sudden_weight_changes",
+    "urine_changes",
+    "fatigue_weakness",
+    "frequent_urination"
+  ],
+  "categorical_allowed_values": {
+    "red_blood_cells": [
+      "normal",
+      "abnormal"
+    ],
+    "pus_cells": [
+      "normal",
+      "abnormal"
+    ],
+    "hypertension": [
+      "yes",
+      "no"
+    ],
+    "diabetes_mellitus": [
+      "yes",
+      "no"
+    ],
+    "loss_of_appetite": [
+      "yes",
+      "no"
+    ],
+    "body_swelling": [
+      "yes",
+      "no"
+    ]
+  },
+  "feature_units": {
+    "albumin": "0-5 urine albumin scale",
+    "blood_glucose": "mg/dL",
+    "blood_urea": "mg/dL",
+    "serum_creatinine": "mg/dL",
+    "potassium": "mEq/L",
+    "hemoglobin": "g/dL"
+  },
+  "label_mapping": {
+    "notckd": 0,
+    "ckd": 1
+  },
+  "risk_thresholds": {
+    "low_max_exclusive": 0.4,
+    "medium_max_exclusive": 0.7
+  }
+}

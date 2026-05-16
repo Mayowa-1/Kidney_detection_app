@@ -1,0 +1,44 @@
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+!backend/.env.example
+!frontend/.env.example
+
+# Local databases and runtime files
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# ML data and generated model files
+ml/data/*.csv
+ml/artifacts/*.pkl
+!ml/artifacts/kidney_model_pipeline.pkl
+
+# JavaScript dependencies and build output
+node_modules/
+dist/
+*.tsbuildinfo
+frontend/node_modules/
+frontend/dist/
+frontend/vite.config.js
+frontend/vite.config.d.ts
+
+# Test / coverage output
+coverage/
+htmlcov/
+.coverage

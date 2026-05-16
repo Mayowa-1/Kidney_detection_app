@@ -1,0 +1,50 @@
+[
+  {
+    "feature": "hemoglobin",
+    "importance_mean": 0.29067693882888385
+  },
+  {
+    "feature": "hypertension",
+    "importance_mean": 0.2591137426934139
+  },
+  {
+    "feature": "diabetes_mellitus",
+    "importance_mean": 0.13375349467490186
+  },
+  {
+    "feature": "albumin",
+    "importance_mean": 0.11419940433400236
+  },
+  {
+    "feature": "serum_creatinine",
+    "importance_mean": 0.10661441890392301
+  },
+  {
+    "feature": "blood_urea",
+    "importance_mean": 0.028680546857838843
+  },
+  {
+    "feature": "blood_glucose",
+    "importance_mean": 0.02577706428888001
+  },
+  {
+    "feature": "pus_cells",
+    "importance_mean": 0.013485821936185138
+  },
+  {
+    "feature": "potassium",
+    "importance_mean": 0.012147622511916058
+  },
+  {
+    "feature": "loss_of_appetite",
+    "importance_mean": 0.007234117917648369
+  },
+  {
+    "feature": "body_swelling",
+    "importance_mean": 0.004926199227947381
+  },
+  {
+    "feature": "red_blood_cells",
+    "importance_mean": 0.003390627824459213
+  }
+]

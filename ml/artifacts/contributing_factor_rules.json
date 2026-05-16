@@ -1,0 +1,74 @@
+[
+  {
+    "feature": "serum_creatinine",
+    "operator": ">",
+    "threshold": 1.3,
+    "message": "High serum creatinine"
+  },
+  {
+    "feature": "blood_urea",
+    "operator": ">",
+    "threshold": 40,
+    "message": "Elevated blood urea"
+  },
+  {
+    "feature": "hemoglobin",
+    "operator": "<",
+    "threshold": 12,
+    "message": "Low hemoglobin"
+  },
+  {
+    "feature": "potassium",
+    "operator": ">",
+    "threshold": 5.2,
+    "message": "High potassium"
+  },
+  {
+    "feature": "blood_glucose",
+    "operator": ">",
+    "threshold": 140,
+    "message": "Elevated blood glucose"
+  },
+  {
+    "feature": "albumin",
+    "operator": ">",
+    "threshold": 0,
+    "message": "Albumin detected"
+  },
+  {
+    "feature": "hypertension",
+    "operator": "==",
+    "threshold": "yes",
+    "message": "Hypertension reported"
+  },
+  {
+    "feature": "diabetes_mellitus",
+    "operator": "==",
+    "threshold": "yes",
+    "message": "Diabetes mellitus reported"
+  },
+  {
+    "feature": "red_blood_cells",
+    "operator": "==",
+    "threshold": "abnormal",
+    "message": "Abnormal red blood cells"
+  },
+  {
+    "feature": "pus_cells",
+    "operator": "==",
+    "threshold": "abnormal",
+    "message": "Abnormal pus cells"
+  },
+  {
+    "feature": "body_swelling",
+    "operator": "==",
+    "threshold": "yes",
+    "message": "Body swelling reported"
+  },
+  {
+    "feature": "loss_of_appetite",
+    "operator": "==",
+    "threshold": "yes",
+    "message": "Loss of appetite reported"
+  }
+]
