@@ -1,50 +1,62 @@
 [
   {
     "feature": "hemoglobin",
-    "importance_mean": 0.29067693882888385
-  },
-  {
-    "feature": "hypertension",
-    "importance_mean": 0.2591137426934139
-  },
-  {
-    "feature": "diabetes_mellitus",
-    "importance_mean": 0.13375349467490186
-  },
-  {
-    "feature": "albumin",
-    "importance_mean": 0.11419940433400236
+    "importance_mean": 0.044866666666666645,
+    "importance_std": 0.018155011551757378
   },
   {
     "feature": "serum_creatinine",
-    "importance_mean": 0.10661441890392301
+    "importance_mean": 0.019733333333333325,
+    "importance_std": 0.009024411338142784
   },
   {
-    "feature": "blood_urea",
-    "importance_mean": 0.028680546857838843
+    "feature": "albumin",
+    "importance_mean": 0.017733333333333334,
+    "importance_std": 0.007224649164876837
   },
   {
-    "feature": "blood_glucose",
-    "importance_mean": 0.02577706428888001
+    "feature": "diabetes_mellitus",
+    "importance_mean": 0.0033333333333333106,
+    "importance_std": 0.0027808871486152387
   },
   {
     "feature": "pus_cells",
-    "importance_mean": 0.013485821936185138
+    "importance_mean": 0.0013999999999999902,
+    "importance_std": 0.001051982255870614
+  },
+  {
+    "feature": "blood_glucose",
+    "importance_mean": 0.0,
+    "importance_std": 0.0
+  },
+  {
+    "feature": "blood_urea",
+    "importance_mean": 0.0,
+    "importance_std": 0.0
   },
   {
     "feature": "potassium",
-    "importance_mean": 0.012147622511916058
-  },
-  {
-    "feature": "loss_of_appetite",
-    "importance_mean": 0.007234117917648369
-  },
-  {
-    "feature": "body_swelling",
-    "importance_mean": 0.004926199227947381
+    "importance_mean": 0.0,
+    "importance_std": 0.0
   },
   {
     "feature": "red_blood_cells",
-    "importance_mean": 0.003390627824459213
+    "importance_mean": 0.0,
+    "importance_std": 0.0
+  },
+  {
+    "feature": "hypertension",
+    "importance_mean": 0.0,
+    "importance_std": 0.0
+  },
+  {
+    "feature": "loss_of_appetite",
+    "importance_mean": 0.0,
+    "importance_std": 0.0
+  },
+  {
+    "feature": "body_swelling",
+    "importance_mean": 0.0,
+    "importance_std": 0.0
   }
 ]

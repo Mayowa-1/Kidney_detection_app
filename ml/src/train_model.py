@@ -306,6 +306,47 @@ def risk_category_from_probability(probability: float) -> str:
     return "High"
 
 
+def augment_healthy_boundary_samples(
+    X: pd.DataFrame, y: pd.Series, random_state: int, n_samples: int = 40
+) -> tuple[pd.DataFrame, pd.Series]:
+    """Add synthetic healthy (Not-CKD) samples with hemoglobin in the 12.0–12.65 range.
+
+    The original UCI dataset has zero healthy patients with hemoglobin below 12.65,
+    which causes the model to treat any hemoglobin < 12.65 as a strong CKD signal.
+    Clinically, hemoglobin 12.0–12.65 is normal for many individuals. This function
+    generates realistic healthy samples in that gap so the model doesn't over-rely
+    on hemoglobin alone for borderline values.
+    """
+    rng = np.random.default_rng(random_state)
+
+    # Distributions derived from existing Not-CKD patients in the dataset
+    synthetic_rows = []
+    for _ in range(n_samples):
+        row = {
+            "albumin": 0.0,  # all Not-CKD have albumin=0
+            "blood_glucose": rng.uniform(70, 140),
+            "blood_urea": rng.uniform(7, 25),
+            "serum_creatinine": rng.uniform(0.4, 1.2),
+            "potassium": rng.uniform(3.5, 5.0),
+            "hemoglobin": rng.uniform(12.0, 12.65),
+            "red_blood_cells": "normal",
+            "pus_cells": "normal",
+            "hypertension": "no",
+            "diabetes_mellitus": "no",
+            "loss_of_appetite": "no",
+            "body_swelling": "no",
+        }
+        synthetic_rows.append(row)
+
+    synthetic_X = pd.DataFrame(synthetic_rows, columns=MODEL_FEATURES)
+    synthetic_y = pd.Series([0] * n_samples, dtype=int)
+
+    augmented_X = pd.concat([X, synthetic_X], ignore_index=True)
+    augmented_y = pd.concat([y, synthetic_y], ignore_index=True)
+
+    return augmented_X, augmented_y
+
+
 def build_pipeline(random_state: int) -> Pipeline:
     numeric_pipeline = Pipeline(
         steps=[
@@ -553,6 +594,12 @@ def main() -> None:
         test_size=args.test_size,
         random_state=args.random_state,
         stratify=y,
+    )
+
+    # Augment training set with synthetic healthy samples in the hemoglobin
+    # 12.0–12.65 gap where the original dataset has zero Not-CKD examples.
+    X_train, y_train = augment_healthy_boundary_samples(
+        X_train, y_train, random_state=args.random_state, n_samples=40
     )
 
     pipeline = build_pipeline(args.random_state)
